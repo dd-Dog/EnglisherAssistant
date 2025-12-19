@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 主题绿色 -->
+    <color name="colorPrimary">#4CAF50</color>
+    <color name="colorPrimaryDark">#388E3C</color>
+    <color name="colorPrimaryLight">#81C784</color>
+    <color name="colorPrimaryVeryLight">#C8E6C9</color>
+    <color name="colorAccent">#4CAF50</color>
+    
+    <!-- 背景色 -->
+    <color name="colorBackground">#F1F8E9</color>
+    <color name="colorSurface">#FFFFFF</color>
+    
+    <!-- 文字色 -->
+    <color name="colorOnSurface">#212121</color>
+    <color name="colorOnSurfaceSecondary">#757575</color>
+    <color name="colorOnPrimary">#FFFFFF</color>
+    
+    <!-- 功能色 -->
+    <color name="colorError">#E53935</color>
+    <color name="colorDanger">#E53935</color>
+    <color name="colorSuccess">#43A047</color>
+    
+    <!-- 其他颜色 -->
+    <color name="white">#FFFFFF</color>
+    <color name="colorIconBackground">#E8F5E9</color>
+    <color name="colorSurfaceVariant">#E8F5E9</color>
+    
+    <!-- 其他绿色变体 -->
+    <color name="green_50">#E8F5E9</color>
+    <color name="green_100">#C8E6C9</color>
+    <color name="green_200">#A5D6A7</color>
+    <color name="green_300">#81C784</color>
+    <color name="green_400">#66BB6A</color>
+    <color name="green_500">#4CAF50</color>
+    <color name="green_600">#43A047</color>
+    <color name="green_700">#388E3C</color>
+    <color name="green_800">#2E7D32</color>
+    <color name="green_900">#1B5E20</color>
+</resources>
