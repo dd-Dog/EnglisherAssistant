@@ -1,0 +1,621 @@
+{
+  "paperId": "CET6_2023_12_1",
+  "content_type": "analysis",
+  "year": 2023,
+  "month": 12,
+  "index": 1,
+  "type": "CET6",
+  "title": "2023年12月大学英语六级考试(第一套)答案解析",
+  "writing": {
+    "referenceEssay": {
+      "text": "As is known to all, gaining a sound knowledge of the basics is of vital importance for students to master an academic subject. I fully agree with the above opinion. I have two arguments to support it.\n\nFirst of all, learning the basics helps students be prepared to master an academic subject. As everyone knows, learning is a step-by-step process. Students should start with the basic knowledge of an academic subject before they are able to reach a higher level. Moreover, the knowledge of the basics contains the universal law of a subject, which can be applied to different branches of the academic subject. Thus gaining a sound knowledge of the basics is necessary for mastering the knowledge of various branches of the academic subject.\n\nIn conclusion, gaining a sound knowledge of the basics is extremely important for students to master an academic subject. It can not only help students be prepared for the future study but also help them master the knowledge of different branches of the academic subject.",
+      "translation": "人们普遍认为，获得扎实的基础知识对学生掌握一门学科至关重要。我完全同意上述观点。我有两个理由来支持这一观点。\n\n首先，学习基础知识有助于学生为掌握一门学科做好准备。众所周知，学习是一个循序渐进的过程。学生应该从一门学科的基础知识开始，然后才能达到更高的水平。此外，基础知识包含了一门学科的一般规律，可以适用于该学科的不同分科。因此，获得扎实的基础知识对于掌握该学科各个分科的知识是必要的。\n\n总之，获得扎实的基础知识对于学生掌握一门学科是极其重要的。它不仅可以帮助学生为以后的学习做好准备，还可以帮助他们掌握该学科不同分科的知识。"
+    },
+    "structureAnalysis": [
+      {
+        "part": "introduction",
+        "comment": "表明个人立场，即完全同意\"获得扎实的基础知识对学生掌握一门学科至关重要\"这一观点。"
+      },
+      {
+        "part": "body",
+        "comment": "分别从\"为掌握一门学科做好准备\"和\"基础知识适用于该学科的不同分科\"论证上述观点，由连接词First of all和Moreover引出。"
+      },
+      {
+        "part": "conclusion",
+        "comment": "总结全文，重申观点。"
+      }
+    ],
+    "usefulExpressions": [
+      { "expression": "master", "meaning": "掌握" },
+      { "expression": "step-by-step", "meaning": "循序渐进的" },
+      { "expression": "reach a higher level", "meaning": "达到更高的水平" },
+      { "expression": "contain", "meaning": "包含" },
+      { "expression": "universal law", "meaning": "一般规律" },
+      { "expression": "be applied to", "meaning": "应用于" },
+      { "expression": "branch", "meaning": "(学科及语言的)分支" },
+      { "expression": "various", "meaning": "各种各样的" }
+    ],
+    "writingPatterns": [
+      {
+        "pattern": "I fully agree with the above opinion.",
+        "meaning": "我完全同意上述观点",
+        "usage": "常用于作文首段，表明自己的态度"
+      },
+      {
+        "pattern": "It can not only...but also...",
+        "meaning": "它不仅可以……，还可以……",
+        "usage": "常用来强调某事物的重要作用"
+      }
+    ]
+  },
+  "listening": {
+    "sectionA": {
+      "conv1": {
+        "script": "M: Hello, doctor.\nW: Hello, please take a seat. I have your test results here, and it's good news. The blood test came back clear. There is no indication of any digestive issues.\nM: So then why do I feel so poorly all the time?\nW: It's probably due to overwork and stress.\nM: No, it can't be. I've always been working hard, but I've never felt stress. Other people suffering complain about that, but I don't. It must be something else.\nW: What you have just described is a common sentiment. Many people who suffer from stress fail to recognise it. You told me you often work long into the night, right?\nM: Yes, most days in fact. But I've been doing that for about 20 years now.\nW: That doesn't matter. You could have been suffering from stress for 20 years without knowing it, and now it's catching up to you.\nM: But what about my feeling tired all the time and not being able to sleep well at night?\nW: Those are common consequences of stress. And if you don't sleep well, then of course you will feel fatigued. I'm going to prescribe some special sleeping pills for you. They have a soft, gentle effect and are made from natural ingredients, so your stomach should tolerate them fine, and there shouldn't be any negative side effects. Take one with your dinner and come see me after a month. If there is no improvement, I'll give you something stronger.\nM: Thank you, doctor.\nW: That's not all. You should try and work less. Is there any way you can decrease your workload?\nM: Um, I'd have to think about it. I'm a restaurant manager and this industry is very competitive. There are many things to keep track of and stay on top of.\nW: I recommend you think about delegating some responsibilities to someone else. I'm not asking you to retire. Just to slow down a bit. It's for your own health.",
+        "1": {
+          "correctAnswer": "B",
+          "question": "What do we learn about the man from his test results?",
+          "analysis": {
+            "keyClue": "There is no indication of any digestive issues.",
+            "reason": "医生明确表示血检正常，没有任何消化问题的迹象。",
+            "detailedExplanation": "对话开头，女士说男士的检查结果出来了，是好消息。血检正常，没有任何消化问题的迹象。由此可知，B项与对话内容相符。"
+          }
+        },
+        "2": {
+          "correctAnswer": "C",
+          "question": "What does the woman think is a common phenomenon among many people?",
+          "analysis": {
+            "keyClue": "Many people who suffer from stress fail to recognise it.",
+            "reason": "女士指出许多人并未意识到自己承受的压力",
+            "detailedExplanation": "对话中间，女士说男士感觉不舒服可能是因为过于繁重的工作和压力，男士却反驳说自己从没感到过压力，女士说男士描述的这种看法是普遍的，随后指明这一普遍看法是指\"许多承受压力的人没有意识到这一点\"，故C项与对话内容相符。"
+          }
+        },
+        "3": {
+          "correctAnswer": "A",
+          "question": "What does the woman say she will do for the man?",
+          "analysis": {
+            "keyClue": "I'm going to prescribe some special sleeping pills for you.",
+            "reason": "女士表示会给男士开药",
+            "detailedExplanation": "对话中间，男士询问女士自己总觉得很累，晚上睡不好觉是怎么回事，女士解释说这些症状都是压力带来的常见后果，并说：\"我将给你开一些专门的安眠药。\"由此可知，A项与对话内容相符。"
+          }
+        },
+        "4": {
+          "correctAnswer": "D",
+          "question": "What does the man say about the industry he is engaged in?",
+          "analysis": {
+            "keyClue": "This industry is very competitive.",
+            "reason": "男士明确说明行业竞争激烈",
+            "detailedExplanation": "对话最后，女士建议男士应该少干点活，并询问男士有什么办法可以减少他的工作量，男士回答说：\"我是一名餐厅经理，这个行业竞争非常激烈。\"由此可知，男士所从事的行业充满了竞争，D项与对话内容相符。"
+          }
+        }
+      },
+      "conv2": {
+        "script": "W: Today on People in the News, our guest is John Williams. The name may not sound familiar to you, but John was once an acclaimed basketball player. John, you stunned fans by leaving the sport at just 25. Why did you retire so early?\nM: Meg, I loved being an athlete, but I didn't love being a celebrity. I was in the limelight when I was still a high school student and went professional right after high school graduation, which was a mistake. I was a shy kid and I wasn't ready for all the media attention.\nW: But walking away from millions of dollars at the height of your career, most people wouldn't be able to resist the lure of such a high salary. When you left the sport, there was speculation that you were having issues with your teammates or even an injury.\nM: Not at all. It was hard to quit. I was tempted to stay in the game, because I love basketball and I loved my team. As for money, I turned professional at 18. So I'd actually earned a lot and saved most of it, because I had great financial advisers. I knew basketball wasn't a career with a lot of longevity for most players, so I wanted to change careers while I was still young.\nW: Okay, that was 20 years ago, and you're back in the news. You've created a foundation that works to get more kids playing team sports. Why?\nM: I went to university and I studied public health and learned about the seriousness of the obesity epidemic, particularly among kids and adolescents in poor communities. I've spent the last two decades trying to alleviate the problem. The foundation is just the latest attempt.\nW: The foundation uses private donations to support basketball teams for girls and boys in primary school, right?\nM: Actually, we support teams for secondary school students, too, and also have some public funding.",
+        "5": {
+          "correctAnswer": "A",
+          "question": "Why did John Williams leave the sport of basketball at just 25?",
+          "analysis": {
+            "keyClue": "I didn't love being a celebrity. I was a shy kid and I wasn't ready for all the media attention.",
+            "reason": "男士不喜欢成为公众焦点",
+            "detailedExplanation": "对话开头，女士问男士为什么这么早退役，男士回答说自己不喜欢当名人，并说道：\"我是一个害羞的孩子，而且我还没有准备好接受所有媒体的关注。\"由此可知，约翰年纪轻轻就从篮球运动退役，是为了避免成为焦点，A项与对话内容相符。"
+          }
+        },
+        "6": {
+          "correctAnswer": "C",
+          "question": "What does the man say about basketball as a career for most players?",
+          "analysis": {
+            "keyClue": "Basketball wasn't a career with a lot of longevity for most players.",
+            "reason": "篮球职业持续时间不长",
+            "detailedExplanation": "对话中间，男士说：\"我知道对大多数球员来说，(打)篮球并不是一项长久的职业，所以我想在还年轻的时候改变职业。\"由此可知，C项与对话内容相符。"
+          }
+        },
+        "7": {
+          "correctAnswer": "D",
+          "question": "What do we learn from the woman about John Williams 20 years later?",
+          "analysis": {
+            "keyClue": "You're back in the news.",
+            "reason": "女士指出他再次登上新闻",
+            "detailedExplanation": "对话中女士对男士说：\"好吧，那是20年前的事了，现在你又上新闻了。\"由此可知，D项与对话内容相符。A项是根据男士所说的financial advisers设置的干扰项，男士原话是他有很棒的财务顾问，而不是他自己成为了财务顾问，故排除。"
+          }
+        },
+        "8": {
+          "correctAnswer": "B",
+          "question": "What has the man spent the last two decades trying to do?",
+          "analysis": {
+            "keyClue": "Trying to alleviate the obesity problem.",
+            "reason": "男士致力于缓解肥胖问题",
+            "detailedExplanation": "对话最后，男士说自己大学的专业是公共卫生，他了解到肥胖症流行的严重性，在过去的20年里，一直都致力于缓解这一问题。由此可知，B项与对话内容相符。"
+          }
+        }
+      }
+    },
+    "sectionB": {
+      "passage1": {
+        "script": "Kate Atkinson was born in York, England, in 1951. She worked hard to gain her credentials as an author. She studied English Literature at University in Scotland. After graduating in 1974, she researched a doctorate on American Literature. Later, she taught at the university she graduated from, and began writing short stories in 1981. She began writing for women's magazines after winning the 1986 Woman's Own Short Story Competition. Her first novel, Behind the Scenes at the Museum, won the 1995 UK Book of the Year award. The book is set in Yorkshire and has been adapted for radio, theatre, and TV. She has written two plays for a theatre in Edinburgh—the first was called Nice and the second Abandonment, performed as part of the Edinburgh Festival in August 2000.\n\nWhatever genre Atkinson writes in, her books touch on the themes of love and loss and how to carry on. They are always presented with ingenuity and a wicked sense of humor. Her books tend to be populated by odd, sometimes sinful, and generally flawed eccentrics who become credible by virtue of being so fully realized. Her books have frequently been described as comedies of manners. That is to say, comedies that represent the complex and sophisticated code of behaviour current in fashionable circles of society, where appearances count more than true moral character. A comedy of manners tends to reward its clever and deceitful characters, rather than punish their bad deeds. The humor of a comedy of manners relies on verbal wit and playful teasing.",
+        "9": {
+          "correctAnswer": "D",
+          "question": "When did Kate Atkinson begin to write for women's magazines?",
+          "analysis": {
+            "keyClue": "After winning the 1986 Woman's Own Short Story Competition",
+            "reason": "获奖后开始为女性杂志写作",
+            "detailedExplanation": "听力原文提到，凯特·阿特金森在1986年赢得\"女性自己的短篇小说比赛\"后开始为女性杂志撰稿。由此可知，凯特·阿特金森是在作品获奖之后开始为女性杂志撰稿的，故选项D正确。文中并未提到她所任教的大学的名字，故选项A排除；文中虽然提到她1974年毕业后攻读了美国文学博士学位，以及后来出版第一部小说《博物馆的幕后故事》，但前者是她在为女性杂志撰稿之前，后者是她在为女性杂志撰稿之后，故选项B、C都排除。"
+          }
+        },
+        "10": {
+          "correctAnswer": "A",
+          "question": "What did Kate Atkinson's books touch on?",
+          "analysis": {
+            "keyClue": "themes of love and loss",
+            "reason": "原文直接点明主题",
+            "detailedExplanation": "文章中间部分提到，无论阿特金森以何种体裁写作，她的作品都涉及爱与失去，以及如何继续下去的主题，选项A是文中的原词，故为正确选项。其他三项都是根据文中的个别词汇code of behaviour、eccentrics、fashionable circles等设置的干扰项，故均排除。"
+          }
+        },
+        "11": {
+          "correctAnswer": "C",
+          "question": "What do we learn about the clever and deceitful characters in a comedy of manners?",
+          "analysis": {
+            "keyClue": "reward its clever and deceitful characters, rather than punish their bad deeds",
+            "reason": "风俗喜剧奖励聪明而狡诈的人物",
+            "detailedExplanation": "文章后半部分介绍了阿特金森的文章风格，被称为风俗喜剧，并在结尾处指出了风俗喜剧的一个特点：风俗喜剧往往会奖励那些聪明而又狡诈的人物，而不是惩罚他们的恶行。选项C是对reward its clever and deceitful characters, rather than punish their bad deeds的同义转述，故为正确选项。其他三项文中都没有提到，故均排除。"
+          }
+        }
+      },
+      "passage2": {
+        "script": "Why is adaptability an important skill to exercise in the workplace? Simply put, adaptability is a skill employers are increasingly looking for. When you spend time learning a new task rather than resisting it, your productivity goes up. You can also serve as an example to your co-workers who may be having trouble adapting, and can help lead your team forward. Strategy consultant, Dorie Clark, explains it to us this way. \"I'd say that adaptability is an important skill in the workplace because frankly, circumstances change. Competitors introduce new products, economy might enter a recession, customer preferences differ over time, and more. If you shake your fist at the sky and say why can't it stay the same, that's not going to do very much good. Instead, you need to recognise when circumstances have changed, so you can take appropriate action based on what is, rather than how you wish the world would be. That enables you to make more accurate, informed and effective choices.\"\n\nAlso, the workplace itself has been evolving. Today's work culture and management style is often based on teamwork, rather than a rigid hierarchy. Brainstorming, which requires creativity, flexibility, and emotional intelligence, is a typical problem-solving technique. Employees who are unable or unwilling to participate will not easily move forward in the company. Employees who are flexible demonstrate other skills too. They can reprioritize quickly when changes occur and suggest additional modifications when something is not working. They can also regroup quickly when a setback occurs, adapting to the new situation confidently and without overreacting.",
+        "12": {
+          "correctAnswer": "B",
+          "question": "Why does the speaker say adaptability is an important skill to exercise in the workplace?",
+          "analysis": {
+            "keyClue": "adaptability is a skill employers are increasingly looking for",
+            "reason": "雇主越来越重视适应能力",
+            "detailedExplanation": "文章开头便提出问题：为什么说适应能力是在职场中要锻炼的一项重要技能？接下来第二句就回答了这个问题：适应能力是雇主越来越追求的一项技能。因此，选项B正确，选项中的seeking after是文中looking for的同义转述。"
+          }
+        },
+        "13": {
+          "correctAnswer": "A",
+          "question": "What does adaptability enable us to do according to strategy consultant Dorie Clark?",
+          "analysis": {
+            "keyClue": "make more accurate, informed and effective choices",
+            "reason": "适应能力帮助做出更好的选择",
+            "detailedExplanation": "文章开头在提出了适应能力的重要性之后，引出了战略顾问多莉·克拉克的解释。她的解释很长，还列举了几个例子，最后才得出结论——适应能力能让你根据实际情况采取适当的行动，做出更准确、更明智和更有效的选择。选项A是对这个结论的概括，为正确选项。其他三个选项文中都未提及，故均排除。"
+          }
+        },
+        "14": {
+          "correctAnswer": "D",
+          "question": "What do we learn about today's work culture from the passage?",
+          "analysis": {
+            "keyClue": "based on teamwork",
+            "reason": "当今工作文化强调团队合作",
+            "detailedExplanation": "文章后半部分提到，如今的工作文化和管理方式往往基于团队合作，而不是过于严格的等级制度。因此，选项D正确。"
+          }
+        },
+        "15": {
+          "correctAnswer": "C",
+          "question": "What are employees with adaptability able to do when changes occur?",
+          "analysis": {
+            "keyClue": "reprioritize quickly",
+            "reason": "能够迅速调整优先事项",
+            "detailedExplanation": "文章最后指出，灵活的员工能在变化发生时迅速调整优先次序，并在某些事情行不通时提出额外的调整建议。因此选项C正确，选项中的Decide on new priorities和speedily分别对应原文中的reprioritize和quickly。"
+          }
+        }
+      }
+    },
+    "sectionC": {
+      "recording1": {
+        "script": "What makes humans different from other species? Some philosophers argue it's morals or ethics, while some scientists assert it's our greater cognitive development. But I argue that the main difference is our desire to combat routine. This makes being creative a biological mandate, as what we seek in art and technology is surprise, not simply a fulfillment of expectations.\n\nAs a result, a wild imagination has characterized the history of our species. We build intricate habitats, devise complex recipes for our food, wear clothes that reflect constant changes in fashion, communicate with elaborate signs, symbols, and sounds, and travel between habitats on wings and wheels of our own design. To satisfy our appetite for novelty, innovation is key. But who innovates?\n\nNow, many people, both laymen and experts, believe that only geniuses innovate. But I believe that innovation is not something that only a few people do. The innovative drive lives in every human brain, and the resulting war against the repetitive is what powers the massive changes that distinguish one generation from the next. The drive to create the new is a trait of being human. We build cultures by the hundreds and tell new stories by the millions. We create and surround ourselves with things that have never existed before, while animals do not. But where do our new ideas come from?\n\nAccording to many, new ideas come from seemingly nowhere to great minds. From this perspective, new ideas are almost like magic. They come in a flash of inspiration to a select few. However, the reality is that, across the spectrum of human activities, prior work propels the creative process. We may think of innovation as being the result of inspiration or genius, but it's really the result of developing the ideas of others further. This happens in technology, where one invention enables or inspires further inventions. And it happens in the arts, as writers, composers, and painters use the work of previous artists in their own work. The human brain works from precedent. We take the ideas we've inherited and put them together into some new shape.\n\nWhat is a true creator? Is a creator a genius who makes something out of nothing? No. Creators are simply humans who use what they inherit, who absorb the past and manipulate it to create possible futures. Thus, humans are creators as a rule rather than as an exception.",
+        "16": {
+          "correctAnswer": "A",
+          "question": "What question does the speaker address in this talk?",
+          "analysis": {
+            "keyClue": "What makes humans different from other species?",
+            "reason": "开头直接提出该问题",
+            "detailedExplanation": "在讲座开头，讲话者便提出了\"是什么让人类与其他物种不同\"这个问题。由此很容易得出正确答案为选项A。"
+          }
+        },
+        "17": {
+          "correctAnswer": "D",
+          "question": "What does the speaker believe about innovation?",
+          "analysis": {
+            "keyClue": "innovation is not something that only a few people do",
+            "reason": "创新是每个人都能做到的",
+            "detailedExplanation": "讲话者在中间部分提到，许多人都认为只有天才才能创新，但讲话者相信，创新不是只有少数人才能做到的事情。由此可知，选项D为正确答案。"
+          }
+        },
+        "18": {
+          "correctAnswer": "C",
+          "question": "How does the human brain work according to the speaker?",
+          "analysis": {
+            "keyClue": "use what they inherit to create new ideas",
+            "reason": "利用已有想法创造新想法",
+            "detailedExplanation": "讲话者提到，人类的大脑是依托先例运作的。我们把继承下来的想法组合在一起，形成新的形态。由此可知，选项C为正确答案，同时可直接排除选项D。选项A中的inspiration和inventions讲座中虽然也有提到，但这不是本题所提问的内容，故选项A排除。讲座中虽有提及absorb，但描述的是创造者吸收过去的经验，不符合题意，故选项B排除。"
+          }
+        }
+      },
+      "recording2": {
+        "script": "Many dog owners would tell you that their dog somehow knows when they're ill or upset, and according to researchers who study dog cognition, those pet owners are right. Dogs do know when their human companions are having a rough time. Not only can your dog sense when you have a cold, but domestic dogs have shown an aptitude for detecting both much smaller mood fluctuations and far more serious physical conditions. This is because dogs are extremely sensitive to changes in the people they're familiar with, and illness causes change. If a person is infected with a virus or bacteria, for example, their odor will be abnormal, and dogs are able to smell that change even if the human can't, because dogs have a much more powerful sense of smell than humans.\n\nResearchers have also found that a person's mood, which can be an indicator of a larger illness, triggers a dog's sense of smell. Human emotions manifest physically in chemical signals that are emitted by the body, and dogs are able to smell those as well. Beyond smell, dogs gather information from a person's voice in order to sense changes.\n\nIn 2014, researchers discovered that dogs have an area of the brain similar to one in humans that allows them to understand emotional cues in the tone of a speaker's voice, beyond what they'd be able to pick up from familiar words alone. A person's voice can also carry indicators of illness. What's not understood quite so well is what dogs understand about these changes. Humans send out lots of cues, but whether dogs know some of these cues mean illness isn't clear. What we perceive as concern on a dog's part might be more like increased curiosity or suspicion that something is wrong with us, and sticking close by is a great way to gather more information about the situation.\n\nSome researchers assert dogs will one day help doctors diagnose diseases, as some dogs have already demonstrated the ability to detect an assortment of ailments, including diabetes and certain types of cancer. But those researchers concede that's probably in the distant future. For now, research suggests dog ownership can have an array of benefits in and of itself. Keeping a pet dog has been shown to bolster health and boost mood. Dogs also help people relax, and they can be a particular comfort to those with chronic diseases.",
+        "19": {
+          "correctAnswer": "A",
+          "question": "What view of many dog owners win support from researchers studying dog cognition?",
+          "analysis": {
+            "keyClue": "their dog somehow knows when they're ill",
+            "reason": "狗能察觉主人不适",
+            "detailedExplanation": "讲话者在开头就提到，许多养狗人士会告诉你，当他们生病或心烦意乱时，他们的狗不知怎么就会知道，而且根据研究狗认知的研究人员的说法，这些宠物主人的感觉是对的。由此很容易得出，选项A为正确答案。"
+          }
+        },
+        "20": {
+          "correctAnswer": "D",
+          "question": "Why can dogs detect their owner's abnormal odor according to the speaker?",
+          "analysis": {
+            "keyClue": "dogs have a much more powerful sense of smell",
+            "reason": "狗的嗅觉极其敏锐",
+            "detailedExplanation": "讲话者在前半部分提到，如果一个人感染了病毒或细菌，他们的气味就会有异常，即使人类不能，狗也能闻出这种气味的变化，因为狗的嗅觉比人类强大得多。由此可知，选项D为正确答案。"
+          }
+        },
+        "21": {
+          "correctAnswer": "B",
+          "question": "What does research suggest for now about dog ownership?",
+          "analysis": {
+            "keyClue": "bolster health and boost mood",
+            "reason": "养狗对身心有益",
+            "detailedExplanation": "讲话者在最后提到，目前，有研究表明，养狗本身就有很多好处，可以促进健康和改善情绪。由此可知，选项B为正确答案，\"身心受益\"是对原文bolster health and boost mood的概括。选项A是强干扰项，其中的chronic diseases讲座中虽然也有提到，但讲的是对那些患有慢性疾病的人来说，狗是一种特别的安慰，而非能确保主人少患慢性病，故排除。"
+          }
+        }
+      },
+      "recording3": {
+        "script": "Earlier this month, the think-tank called Onward published a report, \"A Question of Degree\", which argues that degrees in the creative arts are not good value for money. Ministers, according to Onward, should \"crack down on courses that offer extremely limited value for money to students ten years after graduation\", restricting the ability of such courses to recruit new students, if the average graduate earns below the student loans payment threshold. Courses like science, technology, engineering, and math, and economics, where the average graduate earns a lot, should be favored.\n\nThe report provides insight into a government review which looks at how to reform technical education and how to ensure students get good value for money. At first glance, it might even seem like Onward have a point. According to their data, the majority of creative arts students earn less than 25,000 pounds a year, ten years after graduation. The average male creative arts students, indeed, apparently earn much less than they would, had they simply never gone to university. This isn't really good for anyone, and it's certainly no good for graduates, who are forced to endure a lifestyle where they can never save up, never buy a house, never hope to retire.\n\nOnward have identified a real problem. Creative arts graduates from top universities—like Oxford, with a high proportion of privately-educated students—have fairly good work prospects. Well, 40 percent of all graduates—regardless of their degree—are on less than 25,000 pounds a year, 5 years after graduation. This suggests that the problem isn't really to do with specific students studying specific degrees, but really with the economy as a whole. Regardless of what they've studied, young people find it hard to get ahead unless they're lucky enough to be born with successful parents.\n\nIf ministers want to make education pay for young people, they need to look beyond the higher education sector, towards the wider world. The rewards that education gives us are not measurable. They are not always instantly obvious, and certainly not always direct. An education makes you a different person from the one you would have been if you hadn't received it. We need to look at the value of education not in the context of a bank balance, but of a life. If we continue to allow ourselves to be distracted with talk of \"value for money\", we will all be made poorer as a result.",
+        "22": {
+          "correctAnswer": "B",
+          "question": "What does Onward's report propose ministers should do?",
+          "analysis": {
+            "keyClue": "restrict the ability of such courses to recruit new students",
+            "reason": "限制创意艺术课程招生",
+            "detailedExplanation": "讲话者在开头提到，智库Onward发表了一份题为\"学位问题\"的报告，该报告认为创意艺术专业的学位并非物有所值。Onward认为，部长们应该\"严厉打击那些为毕业10年后的学生提供的性价比极其有限的课程\"，如果毕业生的平均收入低于学生贷款支付门槛，就应该限制这类课程招收新生的能力。由此可知，Onward认为创意艺术专业给学生提供的课程性价比极其有限，应该限制创意艺术课程招收新生的能力，故选项B为正确答案。讲话者明确提到，根据Onward的报告，科学、技术、工程、数学以及经济学等毕业生平均收入较高的课程应受到青睐，故选项A错误。其余两个选项在讲话中并未提及，可排除。"
+          }
+        },
+        "23": {
+          "correctAnswer": "A",
+          "question": "What does the speaker think of Onward's arguments?",
+          "analysis": {
+            "keyClue": "it might even seem like Onward have a point",
+            "reason": "讲话者认为观点表面上合理",
+            "detailedExplanation": "讲话者提到，乍一看，Onward的观点似乎有道理，故选项A为正确答案。其余三个选项在讲话中并未提及，可排除。"
+          }
+        },
+        "24": {
+          "correctAnswer": "C",
+          "question": "What do we learn about British college graduates five years after graduation?",
+          "analysis": {
+            "keyClue": "40 percent of all graduates earn less than £25,000",
+            "reason": "40%的毕业生收入低于该水平",
+            "detailedExplanation": "讲话者提到，40%的毕业生——无论什么样的学位——毕业5年后的年薪还不到2.5万英镑，故选项C为正确答案，同时排除选项D。讲话者提到，毕业生们不得不忍受一种永远无法存钱、永远无法买房、永远无法指望退休的生活方式，这里指的是全体毕业生，而且原文表述的是客观上低收入导致的\"不能\"，而不是主观上的\"不想\"，故排除选项A和B。"
+          }
+        },
+        "25": {
+          "correctAnswer": "B",
+          "question": "What does the speaker say actually accounts for the problem identified by Onward?",
+          "analysis": {
+            "keyClue": "the economy as a whole",
+            "reason": "问题根源在整体经济",
+            "detailedExplanation": "讲话者在后半部分提到，问题并不真正在于那些攻读特定学位的学生，而在于整个经济。由此可知，选项B为正确答案，同时排除选项C。其余两个选项在讲话中并未提及，可排除。"
+          }
+        }
+      }
+    }
+  },
+  "reading": {
+    "sectionA": {
+      "26": {
+        "correctAnswer": "D",
+        "word": "flat",
+        "analysis": {
+          "grammar": "空格前是不定冠词a，空格后是名词stretch及介词of，由此可知，此处是a stretch of的固定短语，意为\"一段；一大片\"。所以，空格处应填入一个形容词或分词，充当名词stretch的定语。",
+          "semantic": "文章开头提及沙漠具有欺骗性，然后提到了莫哈韦沙漠，由此可知，此处进一步解释莫哈韦沙漠是一片什么样的土地，根据常识可知，沙漠一般是\"平坦的\"，故备选形容词和分词中flat符合语境。"
+        }
+      },
+      "27": {
+        "correctAnswer": "A",
+        "word": "apt",
+        "analysis": {
+          "grammar": "空格前是more，空格后是不定式to be，由此可知，空格处应填入一个形容词，构成\"(be)+形容词+to do sth.\"的结构。",
+          "semantic": "根据本句的介绍，莫哈韦沙漠是一片平坦之地，远处有山脉，这样的地理特征\"易于\"联想到发生在火星上的电影的场景，(be)apt to do sth.为固定短语，意为\"易于做某事，倾向于做某事\"，符合语境。"
+        }
+      },
+      "28": {
+        "correctAnswer": "F",
+        "word": "overflowing",
+        "analysis": {
+          "grammar": "空格前是be动词is，空格后是介词with，由此可知，此处应填入一个分词或形容词，构成\"be...with...\"的结构。",
+          "semantic": "文章开篇提到沙漠具有欺骗性，乍一看，它看起来毫无生气、贫瘠且干燥至极。而此处使用however表示转折，指出沙漠其实\"充满了\"生命、神秘和魔力。be overflowing with是固定短语，意为\"充满\"，符合语境。"
+        }
+      },
+      "29": {
+        "correctAnswer": "C",
+        "word": "extremes",
+        "analysis": {
+          "grammar": "空格前面是a land of，空格后是句点，由此可知，空格处应填入名词，充当介词of的宾语。",
+          "semantic": "下文提及，这片沙漠温度波动的范围从严寒到酷热不等，不仅在季节之间，甚至在同一天内也是如此。从严寒到酷热是两个极端，由此可知，此处是说，和大多数沙漠一样，这里也是一片\"极端\"之地，故extremes符合语境。"
+        }
+      },
+      "30": {
+        "correctAnswer": "B",
+        "word": "burning",
+        "analysis": {
+          "grammar": "空格前是vary from freezing to，空格后是hot，由此可知，freezing和hot是语义对等的两种情况。",
+          "semantic": "根据常识可知，沙漠地区昼夜温差大，属于极端地区，与\"严寒\"对应的应该是\"酷热\"，burning hot是固定短语，意为\"酷热\"，符合语境。"
+        }
+      },
+      "31": {
+        "correctAnswer": "N",
+        "word": "synonymous",
+        "analysis": {
+          "grammar": "空格前是have become，空格后是介词短语with places，由此可知，空格处应填入一个形容词或分词，构成\"be/become+形容词/分词+with\"的结构。",
+          "semantic": "上文提及在那里管理和工作的人都戴着宽边帽，这属于特征描述，由此可知，此处要表达的意思是，这已经成为约塞米蒂这样的地方的代名词。be/become synonymous with是固定短语，意为\"与……同义；等同于……\"，符合此处语境。"
+        }
+      },
+      "32": {
+        "correctAnswer": "L",
+        "word": "stimulate",
+        "analysis": {
+          "grammar": "空格前是动词不定式标志to，空格后是名词短语your interest，由此可知，空格处应填入一个动词原形，与your interest构成动宾搭配。",
+          "semantic": "由下文\"尤其是对于任何热爱户外活动的人来说\"可知，此处是说，该保护区拥有丰富的历史、文化、生物多样性和无尽的机会来\"激发\"你的兴趣，故stimulate符合语境。"
+        }
+      },
+      "33": {
+        "correctAnswer": "H",
+        "word": "probably",
+        "analysis": {
+          "grammar": "空格前是连词and，连接并列成分patience和a few spare tires，由此可知，空格处应填入副词，起修饰和限制作用。",
+          "semantic": "由下文\"要想驾驭这些未铺设的'道路'网络\"可知，此处是说，驾驭这些未铺设的\"道路\"网络需要耐心，还需要一些备用轮胎。顾名思义，备用轮胎是备用的，可能用得上，可能用不上，因此，空格处应填入probably，表示一种不确定的说法。"
+        }
+      },
+      "34": {
+        "correctAnswer": "M",
+        "word": "sturdy",
+        "analysis": {
+          "grammar": "空格前是a good，空格后是pair of shoes，由此可知，此处使用了a pair of(一双)这一固定短语，故空格前应填入一个形容词，与good一起修饰pair。",
+          "semantic": "根据常识可知，在户外，尤其是恶劣的自然环境中行走，需要一双\"结实的\"好鞋，故sturdy符合语境。"
+        }
+      },
+      "35": {
+        "correctAnswer": "O",
+        "word": "unique",
+        "analysis": {
+          "grammar": "空格前是不定冠词a，空格后是名词feel，由此可知，空格处应填入一个形容词或分词，充当feel的定语。",
+          "semantic": "上文提及，在\"我\"上一次旅行中，\"我\"惊讶地发现这一地区的很多地方都是由古火山和地质力量塑造而成的，其中大部分至今仍保留着。由此可知，该地区地貌奇特，会给人留下\"独特的\"感觉，故unique符合语境。"
+        }
+      }
+    },
+    "sectionB": {
+      "36": {
+        "correctAnswer": "E",
+        "question": "It is said that agricultural productivity in many African countries has remained low for a century.",
+        "analysis": {
+          "keyClue": "Farm productivity hasn't improved in many parts of Africa for 100 years.",
+          "reason": "E段最后一句引用詹妮弗·布兰克的话，提到\"100年来，非洲许多地区的农业生产力没有提高\"",
+          "detailedExplanation": "由题干关键信息has remained low和for a century定位到E段。该段第一句提到，非洲农民的生产率低体现在了国家经济统计数据中——尽管吸收了如此多的劳动力，农业只创造了15%的国内生产总值。随后在该段最后一句引用詹妮弗·布兰克的话，提到\"100年来，非洲许多地区的农业生产力没有提高\"。由此可知，题干是对原文的同义转述。题干中的productivity remained low对应原文中的farming generates just 15% of GDP和productivity hasn't improved；题干中的for a century对应原文中的for 100 years。"
+        }
+      },
+      "37": {
+        "correctAnswer": "H",
+        "question": "Building connections between farms and major purchasers of their produce can promote African farmers' use of advanced farming techniques.",
+        "analysis": {
+          "keyClue": "One way of spreading knowledge is to link farms to big buyers of their harvests.",
+          "reason": "H段第一句指出，传播知识的一种方法是把农场和收购他们收成的大买家联系起来",
+          "detailedExplanation": "由题干关键信息Building connections between farms and major purchasers和use of advanced farming techniques定位到H段。该段第一句指出，传播知识的一种方法是把农场和收购他们收成的大买家联系起来。随后举例说英国饮料巨头帝亚吉欧在肯尼亚西部建了一个啤酒厂，并将农民组织成小组，改善供应链，让他们获得种子和肥料，然后同意购买他们产出的粮食。由此可知，题干是对原文的同义转述。题干中的Building connections between farms and major purchasers of their produce对应原文中的to link farms to big buyers of their harvests。"
+        }
+      },
+      "38": {
+        "correctAnswer": "B",
+        "question": "Parts of Africa are getting warmer much faster than the average, with southern Africa witnessing roughly twice the global warming rate over the last half century.",
+        "analysis": {
+          "keyClue": "Parts of the continent are already warming much more quickly than the average: temperatures in southern Africa have increased by about twice the global rate over the past 50 years.",
+          "reason": "B段第二句指出，非洲大陆部分地区的变暖速度已经远超全球平均水平",
+          "detailedExplanation": "由题干关键信息getting warmer much faster than the average和roughly twice the global warming rate定位到B段。该段第二句指出，非洲大陆部分地区的变暖速度已经远超全球平均水平：在过去的50年里，非洲南部的气温上升速度大约是全球的两倍。由此可知，题干是对原文的同义转述。题干中的Parts of Africa对应原文中的Parts of the continent；题干中的much faster than the average对应原文中的much more quickly than the average；题干中的roughly twice the global warming rate over the last half century对应原文中的about twice the global rate over the past 50 years。"
+        }
+      },
+      "39": {
+        "correctAnswer": "G",
+        "question": "Improved farming practices have enabled Kenyan farmers to increase farm produce remarkably.",
+        "analysis": {
+          "keyClue": "Small coffee farmers in Kenya are able to increase their incomes by 40% by following a few simple guidelines",
+          "reason": "G段前两句指出，更好的技术也有帮助，肯尼亚的咖啡种植小农只需遵循一些简单的指导原则来打理他们的树丛，他们的收入就能增加40%",
+          "detailedExplanation": "由题干关键信息Improved farming practices、Kenyan farmers和increase farm produce remarkably定位到G段。该段前两句指出，更好的技术也有帮助。肯尼亚的咖啡种植小农只需遵循一些简单的指导原则来打理他们的树丛，比如修剪咖啡树枝，只保留三根枝条，他们的收入就能增加40%。随后进一步指出，刚开始很多邻居并没有听从这个建议，但过了一两季，在看到那些遵循建议的人收成大增之后，他们也开始这样做。由此可知，题干是对原文的同义转述。题干中的Improved farming practices对应原文中的Better techniques；题干中的increase farm produce remarkably对应原文中的increase their incomes by 40%和get bigger harvests。"
+        }
+      },
+      "40": {
+        "correctAnswer": "C",
+        "question": "Africa is especially susceptible to the effects of global warming partly because it has difficulty feeding its increasing population even without climate change.",
+        "analysis": {
+          "keyClue": "Africa is particularly vulnerable, in part because it is already struggling to feed itself",
+          "reason": "C段第一句指出，非洲尤其容易受到影响，部分原因在于它本身已经很难养活自己",
+          "detailedExplanation": "由题干关键信息especially susceptible、has difficulty feeding和even without climate change定位到C段。该段第一句指出，非洲尤其容易受到影响，部分原因在于它本身已经很难养活自己，如果要为其快速增长的人口提供食物，即使没有气候变化，它也必须大幅提高产量和生产力。由此可知，题干是对原文的同义转述。题干中的especially susceptible对应原文中的particularly vulnerable；题干中的it has difficulty feeding its increasing population对应原文中的it is already struggling to feed itself；题干中的even without climate change为原词再现。"
+        }
+      },
+      "41": {
+        "correctAnswer": "F",
+        "question": "The use of fertiliser and improved seeds can help Africa's small farmers impressively increase crop yields.",
+        "analysis": {
+          "keyClue": "getting small farmers to use fertiliser and, more important, better seeds. The results can be impressive.",
+          "reason": "F段最后几句指出，焦点主要集中在让小农使用肥料上，更重要的是，用更好的种子。效果十分显著",
+          "detailedExplanation": "由题干关键信息use of fertiliser and improved seeds和impressively increase crop yields定位到F段。该段最后几句指出，当地开始重视农业后，焦点主要集中在让小农使用肥料上，更重要的是，用更好的种子。效果十分显著。例如，高粱的改良品种可以比普通品种的产量高出40%。由此可知，题干是对原文的同义转述。题干中的use of fertiliser and improved seeds对应原文中的to use fertiliser and, more important, better seeds；题干中的impressively increase crop yields对应原文中的produce a crop that is 40% larger than the usual variety。"
+        }
+      },
+      "42": {
+        "correctAnswer": "I",
+        "question": "It has proved even more important to shift from traditional farming to setting up businesses that can bring technology and investment to small farmers in Africa.",
+        "analysis": {
+          "keyClue": "An even more important change is the move from traditional farming to building businesses that can profitably bring technology and investment to small farmers.",
+          "reason": "I段第一句指出，一个更重要的转变是从传统农业转向创立能为小农户带来技术和投资，并从中获利的企业",
+          "detailedExplanation": "由题干关键信息shift from traditional farming和setting up businesses that can bring technology and investment to small farmers定位到I段。该段第一句指出，一个更重要的转变是从传统农业转向创立能为小农户带来技术和投资，并从中获利的企业。由此可知，题干是对原文的同义转述。题干中的shift from traditional farming to setting up businesses对应原文中的the move from traditional farming to building businesses；题干中的bring technology and investment to small farmers为原词重现。"
+        }
+      },
+      "43": {
+        "correctAnswer": "A",
+        "question": "Everyone in the world will have to bear the consequences of climate change, especially Africans.",
+        "analysis": {
+          "keyClue": "Climate change is an issue that will affect everyone on the planet. For Africans its consequences will be particularly bitter.",
+          "reason": "A段第四句和第五句指出，气候变化是一个会影响地球上每一个人的问题。对非洲人来说，其后果将尤其严重",
+          "detailedExplanation": "由题干关键信息Everyone in the world和especially Africans定位到A段。该段第四句和第五句指出，气候变化是一个会影响地球上每一个人的问题。对非洲人来说，其后果将尤其严重。由此可知，题干是对原文的同义转述。题干中的Everyone in the world对应原文中的everyone on the planet；题干中的especially Africans对应原文中的For Africans its consequences will be particularly bitter。"
+        }
+      },
+      "44": {
+        "correctAnswer": "D",
+        "question": "Improvement in farm output per worker in Africa falls far short of that in Asia.",
+        "analysis": {
+          "keyClue": "output per worker has improved by more than half over the past 30 years in Africa, that is still far behind the 2.5 times improvement in Asia",
+          "reason": "D段倒数第二句指出，尽管非洲的人均(农业)产量在过去30年里提高了一半以上，但仍远远落后于亚洲2.5倍的增幅",
+          "detailedExplanation": "由题干关键信息Improvement in farm output per worker和far short of that in Asia定位到D段。该段倒数第二句指出，尽管非洲的人均(农业)产量在过去30年里提高了一半以上，但仍远远落后于亚洲2.5倍的增幅。由此可知，题干是对原文的同义转述。题干中的falls far short of that in Asia对应原文中的far behind the 2.5 times improvement in Asia。"
+        }
+      },
+      "45": {
+        "correctAnswer": "J",
+        "question": "In the long term, the potential for small farms in Africa to increase productivity is quite limited, especially owing to the warming climate and a growing population.",
+        "analysis": {
+          "keyClue": "small-scale farming can go only so far, especially in the face of climate change and population pressure",
+          "reason": "J段指出，但从更长远来看，小规模农业只能起到一定作用，尤其是在面对气候变化和人口压力的情况下",
+          "detailedExplanation": "由题干关键信息small farms、quite limited和especially owing to the warming climate and a growing population定位到J段。该段指出，Illuminum公司的成功表明，技术可以帮助小农场提高生产力。由于非洲如此大规模的人口以农业为生，因此即使生产力的小幅提升也能提高数百万人的收入。但从更长远来看，小规模农业只能起到一定作用，尤其是在面对气候变化和人口压力的情况下。由此可知，题干是对原文的同义转述。题干中的quite limited对应原文中的can go only so far；题干中的owing to the warming climate and a growing population对应原文中的in the face of climate change and population pressure。"
+        }
+      }
+    },
+    "sectionC": {
+      "passage1": {
+        "46": {
+          "correctAnswer": "B",
+          "question": "Why does the formula of tax cuts remain popular though ineffective?",
+          "analysis": {
+            "keyClue": "it lacks for obvious rivals",
+            "reason": "对减税的推崇引来了许多批评人士，但它缺乏明显的竞争对手",
+            "detailedExplanation": "根据题干信息词formula of tax cuts remain popular though ineffective可将答案线索定位至第二段。第二段提及，这个方案虽然不起作用，但这并没有影响它的受欢迎程度。对减税的推崇引来了许多批评人士，但它缺乏明显的竞争对手。由此可知，原文所说的\"竞争对手\"就是指其他解决方案，即没有其他可替代的方案，故答案为B。原文提及很多批评人士批评减税方案，但减税政策仍然受欢迎，这与他们的声音是否在全国范围内被听到无关，故排除A项；C项是结合第一段设置的干扰项，但不停宣传减税不是减税方案仍然受欢迎的原因，故排除；D项原文中没有相关信息，故排除。"
+          }
+        },
+        "47": {
+          "correctAnswer": "C",
+          "question": "What does the author think is a more effective measure for driving economic growth in the U.S.?",
+          "analysis": {
+            "keyClue": "higher wages",
+            "reason": "近几十年的惨痛教训指向了一个大有可为的候选方案：提高工资",
+            "detailedExplanation": "根据题干信息词a more effective measure for driving economic growth可将答案线索定位至第四段。第四段第二句提及，关于经济增长动力，美国需要一个更好的故事。随后第三句说明，近几十年的惨痛教训指向了一个大有可为的候选方案：提高工资。因此C项符合题意，compensation for labor\"劳动报酬\"指的就是原文中所说的wages \"工资\"，increasing对应原文的higher。A项是民主党宣扬的做法，不是作者提出的推动经济增长的措施，故排除；作者提及要少关注GDP季度增长，转而关注工资增长，故排除B项；作者认为减税不起作用，D项与其观点相反，且原文中没有出现\"大规模减税\"的说法，故也排除。"
+          }
+        },
+        "48": {
+          "correctAnswer": "A",
+          "question": "What is the logic underlying the author's viewpoint?",
+          "analysis": {
+            "keyClue": "Consumption drives the American economy, and workers who are paid more can spend more.",
+            "reason": "消费推动美国经济的发展，工资更高的工人消费也会更高",
+            "detailedExplanation": "根据题干信息词logic可将答案线索定位至第八段。第八段中作者指出，同样的逻辑仍然成立，即消费推动美国经济的发展，工资更高的工人消费也会更高。也就是说，工资的增长会推动国家经济的发展，因此答案为A。第八段中的\"逻辑\"指的是第七段中亨利·福特为工人支付高工资，本来是为了提高产量，却意外使工厂的工人也成了福特的客户，但作者举这个例子是为了说明提高工人收入可以带动消费，侧重点不是吸引客户，故排除B项；C项原文缺少相关信息，故排除；第六段作者提出，暂且抛开人们熟悉的提高工资的理由：公平，这里要说的理由是，提高工资可以推动经济增长，由此可知，不是人们熟悉的提高工资的论点已经过时了，而是作者的论点(或者说作者使用的逻辑)不在于此，故排除D项。"
+          }
+        },
+        "49": {
+          "correctAnswer": "B",
+          "question": "What is the basis for higher wages according to the conventional wisdom?",
+          "analysis": {
+            "keyClue": "productivity growth was the only route to higher wages",
+            "reason": "传统观点认为，生产率增长是提高工资的唯一途径",
+            "detailedExplanation": "根据题干信息词conventional wisdom可将答案线索定位至倒数第四段第一句。倒数第四段第一句指出，传统观点认为，生产率增长是提高工资的唯一途径，因此B项符合题意。根据第六段可知，A项是人们熟悉的提高工资的依据，故排除；C项原文未提及，故排除；根据第九段可知，薪酬水平反映了对市场力量的准确判断，但对市场力量的准确判断并非提高工资的依据，故排除D项。"
+          }
+        },
+        "50": {
+          "correctAnswer": "A",
+          "question": "What do we learn about things in the real world in America for the past 50 years or so?",
+          "analysis": {
+            "keyClue": "the widening gap between productivity growth and wage growth since roughly 1970. Productivity has more than doubled; wages have lagged far behind.",
+            "reason": "自大约1970年以来，生产率增幅与工资增幅之间的差距不断扩大",
+            "detailedExplanation": "根据题干信息词real world、the past 50 years or so可将答案线索定位至倒数第二段。倒数第二段开头总结道，在现实世界中，情况更为复杂，工资受到雇主和工人之间激烈争夺的影响，而获胜的一直是雇主。随后说明一个具体论据：大约自1970年以来，生产率增幅与工资增幅之间的差距不断扩大，生产率增长了一倍多，而工资增长却远远落后。由此可知，A项符合题意。其他三项在倒数第二段中均未体现，故均排除。"
+          }
+        }
+      },
+      "passage2": {
+        "51": {
+          "correctAnswer": "D",
+          "question": "What would we expect an editorial board of an academic journal to exhibit in view of its important responsibilities?",
+          "analysis": {
+            "keyClue": "journals would do everything they can to establish a diverse editorial board, reflecting a variety of voices, experiences, and identities",
+            "reason": "希望期刊尽其所能建立一个多元化的编委会，反映各种声音、经历和身份",
+            "detailedExplanation": "根据题干信息词an editorial board of an academic journal可将答案线索定位于第一段。第一段有两句话，第一句提到期刊编辑决定发表的内容，这影响一个领域的发展；第二句指出人们的期望，即希望期刊尽其所能建立一个多元化的编委会，反映各种声音、经历和身份。原文中的diverse和选项D的Diversity基本属于原词复现，由此可知选项D为正确答案。其他三个选项均在原文中找不到对应信息，故均排除。"
+          }
+        },
+        "52": {
+          "correctAnswer": "C",
+          "question": "What do we learn from the findings of a new study in Nature Neuroscience?",
+          "analysis": {
+            "keyClue": "the majority of editors in top psychology and neuroscience journals are male and based in the United States",
+            "reason": "顶尖心理学和神经科学期刊的大多数编辑都是男性，而且都在美国",
+            "detailedExplanation": "根据题干信息词the findings of a new study in Nature Neuroscience可将答案线索定位于第二段。第二段第二句提到，该研究团队发现，顶尖心理学和神经科学期刊的大多数编辑都是男性。很显然，选项C是对该句话的同义转述，其中male-dominated对应原文中的the majority of editors are male，most important对应原文中的top，故选C。选项A与第一段提到的人们对期刊编委会的期望有关，不是研究发现，故排除；选项B是根据第一段第一句所陈述事实所做的推理，也不是研究发现，故排除；选项D在原文中没有相关信息，故排除。"
+          }
+        },
+        "53": {
+          "correctAnswer": "B",
+          "question": "What fact does the author highlight concerning the gender differences in editors of psychology journals?",
+          "analysis": {
+            "keyClue": "the proportion of female editors was significantly lower than the overall proportion of women psychology researchers",
+            "reason": "女性编辑的比例明显低于女性心理学研究人员的总体比例",
+            "detailedExplanation": "根据题干信息词gender differences in editors of psychology journals可将答案线索定位于第三段。第三段主要阐述了心理学期刊编辑中的性别差异。该段最后一句提到，女性编辑的比例明显低于女性心理学研究人员的总体比例。选项B是对这句话的同义转述，故为正确答案。选项A文中没有提到，比较容易排除；选项C和D是利用原文中的seniority(资历)一词设置的干扰项，在原文中没有对应信息支持，故也排除。"
+          }
+        },
+        "54": {
+          "correctAnswer": "A",
+          "question": "What can we infer from the conclusion drawn by the team of the new study on the basis of their findings?",
+          "analysis": {
+            "keyClue": "\"the ideas, values and decision-making biases of men are overrepresented in the editorial positions\"",
+            "reason": "男性的想法、价值观和决策偏好在编辑职位上被过度代表了",
+            "detailedExplanation": "根据题干信息词the conclusion drawn by the team可将答案线索定位于第五段。第五段引号中的内容就是研究小组根据新发现得出的结论：在心理学和神经科学领域最知名的学术期刊中，男性的想法、价值观和决策偏好在编辑职位上被过度代表了。从另一方面来看，在顶尖心理学和神经科学期刊中，女性编辑占比较小，那么女性的想法、价值观和决策偏好没有在编辑职位上得到充分代表，选项A符合该句推论，故为正确答案。选项B是对原文信息的错误推论，原文说的是男性编辑的想法、价值观和决策偏好被过度代表了，而不是对女性同事存在偏见，故排除。选项C和选项D在原文中没有提到，故均排除。"
+          }
+        },
+        "55": {
+          "correctAnswer": "D",
+          "question": "What does the author suggest we do instead of simply blaming the inequality of editorial boards on tradition?",
+          "analysis": {
+            "keyClue": "we should be actively breaking down these existing barriers",
+            "reason": "应该积极打破这些现有的障碍",
+            "detailedExplanation": "根据题干信息词blaming the inequality of editorial boards on tradition可将答案线索定位于第七段。第七段最后一句提到，我们不应该简单地将编委会的不平等归咎于传统，而应该积极打破这些现有的障碍。第七段开头提到，女性在科学领域处于不利地位有结构性原因的，随后举例说明，比如女性的工资较低，面临更大的育儿需求，从而导致其发表的论文和获得的经费较少，而论文少、经费低又导致女性学者达不到期刊任命编辑职位的标准，这些就是女性面临的障碍。因此作者建议我们实施整体结构改革，故选项D正确。其他三个选项不是作者的建议，故均排除。"
+          }
+        }
+      }
+    }
+  },
+  "translation": {
+    "referenceTranslation": "In China, with the arrival of an aging society, the elderly care has received widespread attention. What people talk about the most is what kind of elderly care model should be adopted. Most people believe that the elderly care model needs to be diversified. Through government guidance and social participation, we can establish more and better elderly care service institutions, improve community service centers, encourage home-based self-help elderly care, and promote a model combining family and social elderly care. With the increasing investment in elderly care services from the government and society, elderly care facilities will continue to be upgraded, service quality will be gradually improved, and the elderly will live a more convenient, more comfortable, healthier and happier life.",
+    "keyWords": [
+      { "chinese": "老龄化社会", "english": "an aging society" },
+      { "chinese": "养老", "english": "the elderly care" },
+      { "chinese": "受到普遍关注", "english": "receive widespread attention" },
+      { "chinese": "模式", "english": "model" },
+      { "chinese": "多元化", "english": "diversified" },
+      { "chinese": "政府引导", "english": "government guidance" },
+      { "chinese": "社会参与", "english": "social participation" },
+      { "chinese": "居家自助养老", "english": "home-based self-help elderly care" },
+      { "chinese": "推行", "english": "promote" },
+      { "chinese": "相结合", "english": "combine" },
+      { "chinese": "养老设施", "english": "elderly care facilities" },
+      { "chinese": "升级", "english": "upgrade" }
+    ],
+    "translationPoints": [
+      {
+        "sentence": 1,
+        "point": "\"随着……的到来\"可翻译成介词短语with the arrival of...",
+        "example": "with the arrival of an aging society"
+      },
+      {
+        "sentence": 2,
+        "point": "\"人们谈论最多的\"应翻译成what引导的主语从句，即What people talk about the most；\"应当采取什么样的养老模式\"翻译成what引导的表语从句，即what kind of elderly care model should be adopted，其中\"采取\"应表达为动词adopt",
+        "example": "What people talk about the most is what kind of elderly care model should be adopted."
+      },
+      {
+        "sentence": 3,
+        "point": "本句应翻译为含有宾语从句的主从复合句，主句\"多数人认为\"翻译为Most people believe；\"养老模式需要多元化\"翻译为that引导的宾语从句，即that the elderly care model needs to be diversified",
+        "example": "Most people believe that the elderly care model needs to be diversified."
+      },
+      {
+        "sentence": 4,
+        "point": "本句较长，\"可以通过政府引导和社会参与\"可视为整个句子的方式状语，翻译为介词短语，即Through government guidance and social participation；后面的几个小句为句子主体，为并列关系，可逐一翻译",
+        "example": "Through government guidance and social participation, we can establish more and better elderly care service institutions..."
+      },
+      {
+        "sentence": 5,
+        "point": "本句也较长，\"随着……的持续增加\"可处理为伴随状语，即With the increasing...，其中\"对养老服务事业投入\"翻译为investment in elderly care services；句子主体由几个并列关系的分句构成，可逐一翻译，其中，\"养老设施将不断升级\"翻译为elderly care facilities will continue to be upgraded；\"服务质量逐步改进\"翻译为service quality will be gradually improved；\"老年人的生活将会更加方便舒适、健康快乐\"翻译为and the elderly will live a more convenient, more comfortable, healthier and happier life",
+        "example": "With the increasing investment in elderly care services from the government and society, elderly care facilities will continue to be upgraded..."
+      }
+    ]
+  }
+}

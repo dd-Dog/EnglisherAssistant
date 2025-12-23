@@ -10,6 +10,7 @@
     <uses-permission android:name="android.permission.RECORD_AUDIO" />
 
     <application
+        android:name=".AudioRepeatorApplication"
         android:allowBackup="true"
         android:icon="@mipmap/ic_launcher"
         android:label="@string/app_name"
@@ -51,6 +52,46 @@
             android:name=".ui.NoteDetailActivity"
             android:label="笔记详情"
             android:parentActivityName=".ui.MyNotesActivity" />
+
+        <activity
+            android:name=".ui.ExamPaperListActivity"
+            android:label="试卷列表"
+            android:parentActivityName=".ui.MainActivity" />
+
+        <activity
+            android:name=".ui.ExamDetailActivity"
+            android:label="试卷详情"
+            android:parentActivityName=".ui.ExamPaperListActivity" />
+
+        <activity
+            android:name=".ui.ListeningPracticeActivity"
+            android:label="听力练习"
+            android:parentActivityName=".ui.ExamDetailActivity" />
+
+        <activity
+            android:name=".ui.ReadingPracticeActivity"
+            android:label="阅读练习"
+            android:parentActivityName=".ui.ExamDetailActivity" />
+
+        <activity
+            android:name=".ui.WritingPracticeActivity"
+            android:label="写作练习"
+            android:parentActivityName=".ui.ExamDetailActivity" />
+
+        <activity
+            android:name=".ui.TranslationPracticeActivity"
+            android:label="翻译练习"
+            android:parentActivityName=".ui.ExamDetailActivity" />
+
+        <activity
+            android:name=".ui.WrongQuestionsActivity"
+            android:label="错题本"
+            android:parentActivityName=".ui.MainActivity" />
+
+        <activity
+            android:name=".ui.ExamRecordActivity"
+            android:label="考试记录"
+            android:parentActivityName=".ui.ExamDetailActivity" />
 
         <service
             android:name=".service.MusicService"

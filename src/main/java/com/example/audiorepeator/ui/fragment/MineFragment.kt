@@ -11,8 +11,10 @@ import androidx.activity.result.contract.ActivityResultContracts
 import androidx.appcompat.app.AlertDialog
 import androidx.fragment.app.Fragment
 import com.example.audiorepeator.databinding.FragmentMineBinding
+import com.example.audiorepeator.ui.ExamPaperListActivity
 import com.example.audiorepeator.ui.MyNotesActivity
 import com.example.audiorepeator.ui.MyRecordingsActivity
+import com.example.audiorepeator.ui.WrongQuestionsActivity
 import com.example.audiorepeator.util.PreferencesManager
 
 class MineFragment : Fragment() {
@@ -58,6 +60,16 @@ class MineFragment : Fragment() {
     }
 
     private fun setupUI() {
+        // 试卷列表
+        binding.itemExamPapers?.setOnClickListener {
+            startActivity(Intent(requireContext(), ExamPaperListActivity::class.java))
+        }
+
+        // 错题本
+        binding.itemWrongQuestions?.setOnClickListener {
+            startActivity(Intent(requireContext(), WrongQuestionsActivity::class.java))
+        }
+
         // 我的录音
         binding.itemMyRecordings.setOnClickListener {
             startActivity(Intent(requireContext(), MyRecordingsActivity::class.java))

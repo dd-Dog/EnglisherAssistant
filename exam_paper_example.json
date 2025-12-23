@@ -1,0 +1,172 @@
+[
+  {
+    "year": 2023,
+    "type": "CET4",
+    "title": "2023年12月大学英语四级考试",
+    "listening": [
+      {
+        "section": "Section A",
+        "number": 1,
+        "content": "What does the man suggest the woman do?",
+        "options": [
+          "A. Take a break",
+          "B. Continue working",
+          "C. Ask for help",
+          "D. Change the topic"
+        ],
+        "correctAnswer": "A",
+        "explanation": "男士建议女士休息一下，所以答案是A。",
+        "audioPath": "/storage/emulated/0/Music/listening_2023_1.mp3",
+        "audioStartTime": 0,
+        "audioEndTime": 15000,
+        "score": 1
+      },
+      {
+        "section": "Section A",
+        "number": 2,
+        "content": "Where does the conversation most probably take place?",
+        "options": [
+          "A. In a library",
+          "B. In a bookstore",
+          "C. In a classroom",
+          "D. In a restaurant"
+        ],
+        "correctAnswer": "A",
+        "explanation": "根据对话内容，可以判断对话发生在图书馆。",
+        "audioPath": "/storage/emulated/0/Music/listening_2023_1.mp3",
+        "audioStartTime": 15000,
+        "audioEndTime": 30000,
+        "score": 1
+      }
+    ],
+    "reading": [
+      {
+        "section": "Section A",
+        "number": 1,
+        "type": "WORD_FILLING",
+        "content": "选词填空：从以下选项中选择合适的词填入空白处。",
+        "options": [
+          "A. significant",
+          "B. essential",
+          "C. potential",
+          "D. available"
+        ],
+        "correctAnswer": "B",
+        "explanation": "essential表示'必要的'，符合语境。",
+        "passage": "Education is ___ for personal development. Without proper education, it is difficult to achieve success in modern society.",
+        "score": 1
+      },
+      {
+        "section": "Section B",
+        "number": 1,
+        "type": "PARAGRAPH_MATCHING",
+        "content": "段落匹配：将以下段落与对应的标题匹配。",
+        "options": [
+          "A. The Importance of Exercise",
+          "B. Healthy Eating Habits",
+          "C. Mental Health Awareness",
+          "D. Sleep and Rest"
+        ],
+        "correctAnswer": "A",
+        "explanation": "该段落主要讨论运动的重要性。",
+        "passage": "Regular physical activity is crucial for maintaining good health. It helps strengthen the heart, improve circulation, and boost the immune system. Studies have shown that people who exercise regularly have lower risks of chronic diseases.",
+        "score": 1
+      },
+      {
+        "section": "Section C",
+        "number": 1,
+        "type": "READING_COMPREHENSION",
+        "content": "According to the passage, what is the main idea?",
+        "options": [
+          "A. Technology has improved our lives",
+          "B. Technology has both advantages and disadvantages",
+          "C. Technology should be avoided",
+          "D. Technology is only for young people"
+        ],
+        "correctAnswer": "B",
+        "explanation": "文章讨论了技术的优点和缺点，所以答案是B。",
+        "passage": "Technology has revolutionized the way we live and work. On one hand, it has made communication faster and more convenient. On the other hand, it has also created new challenges such as privacy concerns and job displacement. We must learn to balance the benefits and drawbacks of technological advancement.",
+        "score": 2
+      }
+    ],
+    "translation": {
+      "section": "Translation",
+      "number": 1,
+      "content": "请将以下中文翻译成英文：\n\n随着互联网的普及，越来越多的人开始使用在线教育平台学习新技能。",
+      "correctAnswer": "With the popularity of the Internet, more and more people are using online education platforms to learn new skills.",
+      "referenceAnswer": "With the widespread use of the Internet, an increasing number of people are turning to online education platforms to acquire new skills.",
+      "explanation": "翻译要点：1. '随着...的普及'可以翻译为'With the popularity/widespread use of'；2. '越来越多的人'可以用'more and more people'或'an increasing number of people'；3. '在线教育平台'是'online education platforms'；4. '学习新技能'可以用'learn/acquire new skills'。",
+      "score": 15
+    },
+    "writing": {
+      "section": "Writing",
+      "number": 1,
+      "content": "Directions: For this part, you are allowed 30 minutes to write a short essay on the topic 'The Impact of Social Media'. You should write at least 120 words but no more than 180 words.",
+      "correctAnswer": "",
+      "referenceAnswer": "Social media has become an integral part of our daily lives, bringing both positive and negative impacts. On the positive side, social media platforms enable us to stay connected with friends and family, share information instantly, and access a wealth of knowledge. However, there are also concerns about privacy, cyberbullying, and the spread of misinformation. It is important for users to be aware of these issues and use social media responsibly.",
+      "explanation": "写作要点：1. 开头点明主题；2. 分别论述正面和负面影响；3. 提出建议或总结。",
+      "score": 15
+    }
+  },
+  {
+    "year": 2022,
+    "type": "CET6",
+    "title": "2022年12月大学英语六级考试",
+    "listening": [
+      {
+        "section": "Section A",
+        "number": 1,
+        "content": "What is the main topic of the conversation?",
+        "options": [
+          "A. Climate change",
+          "B. Economic development",
+          "C. Educational reform",
+          "D. Healthcare system"
+        ],
+        "correctAnswer": "A",
+        "explanation": "对话主要讨论气候变化问题。",
+        "audioPath": "/storage/emulated/0/Music/listening_2022_1.mp3",
+        "audioStartTime": 0,
+        "audioEndTime": 20000,
+        "score": 1
+      }
+    ],
+    "reading": [
+      {
+        "section": "Section A",
+        "number": 1,
+        "type": "READING_COMPREHENSION",
+        "content": "What does the author suggest about renewable energy?",
+        "options": [
+          "A. It is too expensive",
+          "B. It is the future of energy",
+          "C. It is unreliable",
+          "D. It is unnecessary"
+        ],
+        "correctAnswer": "B",
+        "explanation": "作者认为可再生能源是未来的能源发展方向。",
+        "passage": "Renewable energy sources such as solar and wind power are becoming increasingly important as we seek to reduce our dependence on fossil fuels. While there are challenges to overcome, the potential benefits for the environment and economy make renewable energy a promising solution for the future.",
+        "score": 2
+      }
+    ],
+    "translation": {
+      "section": "Translation",
+      "number": 1,
+      "content": "请将以下中文翻译成英文：\n\n人工智能技术的发展正在改变我们的工作方式和生活方式。",
+      "correctAnswer": "The development of artificial intelligence technology is changing the way we work and live.",
+      "referenceAnswer": "The advancement of artificial intelligence technology is transforming both our work patterns and lifestyles.",
+      "explanation": "翻译要点：注意'正在改变'的时态，可以用'is changing'或'is transforming'。",
+      "score": 15
+    },
+    "writing": {
+      "section": "Writing",
+      "number": 1,
+      "content": "Directions: For this part, you are allowed 30 minutes to write a short essay on the topic 'The Role of Technology in Education'. You should write at least 150 words but no more than 200 words.",
+      "correctAnswer": "",
+      "referenceAnswer": "Technology has revolutionized education in numerous ways. Online learning platforms provide students with flexible access to courses and resources. Interactive tools and multimedia content make learning more engaging and effective. However, we must also address challenges such as the digital divide and ensure that technology enhances rather than replaces traditional teaching methods.",
+      "explanation": "写作要点：1. 论述技术对教育的积极影响；2. 提及可能存在的挑战；3. 提出平衡的观点。",
+      "score": 15
+    }
+  }
+]
+
